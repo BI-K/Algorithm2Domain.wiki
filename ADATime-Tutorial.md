@@ -243,10 +243,8 @@ Config
 -The name of the class refers to the corresponding dataset. 
 
 Finally you need to register your new model with the app. Add your model to the ```backbone_options``` in ``àpp/app.py```.
-<img width="611" alt="image" src="https://github.com/user-attachments/assets/3b85366d-dde5-4f93-81fc-b3005c0a8fda" />
 
 In order for the app to find your model, if you did not directly add it to the models/models.py-file, add a wrapper class there, which has the same name, as the name you registered in ```backbone_options```.
-<img width="466" alt="image" src="https://github.com/user-attachments/assets/c76379d8-b1d3-4fd3-84d4-86b87a8ccbe4" />
 
 Like in any other language that supports inheritance, you are of course more than welcome to inherit from other models
 
